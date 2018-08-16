@@ -22,7 +22,7 @@
 
 `open Gthereum`
 
-* Place genesis.json there
+* Place [genesis.json](https://raw.githubusercontent.com/gthereum/wiki/master/assets/jsons/genesis.json) there
 
 * Back in Terminal run:
 
@@ -30,7 +30,7 @@
 
 * This should create a geth folder within Gthereum. Go back to Finder and navigate to the geth folder
 
-* Place the attached static-nodes.json in the geth folder
+* Place the [static-nodes.json](https://raw.githubusercontent.com/gthereum/wiki/master/assets/jsons/static-nodes.json) in the geth folder
 
 * In Terminal run:
 
@@ -38,11 +38,13 @@
 
 * You should be in the geth console.
 
-* After a few seconds, type "admin.peers"
+* After a few seconds, type:
+
+`admin.peers`
 
 * Your screen should look like this:
 
-
+![structured text including caps, id, name, network, protocols, etc.](https://raw.githubusercontent.com/gthereum/wiki/master/assets/screenshots/admin.peers.png)
 
 # Mining Gthereum (20 min.)
 
@@ -66,11 +68,11 @@
 
 * You should see something like "Generating DAG: 3%"
 
-* It took 7 min. per epoch on my Mac, and there are two epochs in Gthereum now, so 14 min.
+* It took 7 min. per epoch on a 2016 Macbook Air.
 
-* But eventually the DAG should finish and you should start to see something like this:
+* Eventually the DAG should finish and you should start to see something like this:
 
-
+![Pickaxe emoji](https://raw.githubusercontent.com/gthereum/wiki/master/assets/screenshots/mined-block.png)
 
 * You can then minimize this and let it run all night.
 
@@ -78,7 +80,7 @@
 
 `miner.stop()`
 
-* You can then switch to the second tab in terminal, and see that mining has stopped.
+* You can then switch to the second tab in Terminal, and see that mining has stopped.
 
 * To check your balance, type:
 
