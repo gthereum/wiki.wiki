@@ -85,3 +85,7 @@
 * To check your balance, type:
 
 `web3.fromWei(eth.getBalance(eth.coinbase))`
+
+# Helpful Commands
+
+We recommend you read and bookmark the [[Helpful Commands for Mac]] page.
