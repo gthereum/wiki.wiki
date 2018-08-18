@@ -1,7 +1,7 @@
 # Terminal
 
 geth --datadir ./Gthereum init ./Gthereum/genesis.json  
-geth --fast --datadir ./Gthereum/ --networkid 775 --port 30301 console 2>> ./Gthereum/Gthereum.log
+geth --datadir ./Gthereum/ --networkid 775 --port 30301 console 2>> ./Gthereum/Gthereum.log
 
 tail -f Gthereum/Gthereum.log
 
