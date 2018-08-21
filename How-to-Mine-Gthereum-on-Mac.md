@@ -1,3 +1,7 @@
+Since it's still early days for Gthereum, you can likely mine thousands of GTH in a few overnight sessions from your laptop. So far, this is the easiest way to get started. We are exploring other options, such as running on AWS, but we want to keep costs low for people just getting started.
+
+Below are instructions for Mac, but if you're interested in other platforms, you can follow the [Ethereum documentation](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum).
+
 # Installing Ethereum (15 min.)
 * Open Terminal
 * Run:
