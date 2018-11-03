@@ -1,1 +1,1 @@
-Welcome to the Gthereum Wiki! Please see the sidebar on the right for current pages.
+Welcome to the Gthereum Wiki! Please see the sidebar on the right for [[current pages]].
